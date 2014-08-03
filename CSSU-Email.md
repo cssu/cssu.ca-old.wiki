@@ -4,6 +4,8 @@ The CSSU uses [Namecheap's private email hosting service][namecheap-email]. Memb
 
 To access your email through a web browser, go to <http://mail.cssu.ca>
 
+You can change your password [here](https://privateemail.com/appsuite/#!&app=io.ox/settings&id=io.ox/core).
+
 ### IMAP/POP3/SMTP Settings
 
 ##### Incoming Mail Server (IMAP/POP3)

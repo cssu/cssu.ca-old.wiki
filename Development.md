@@ -1,0 +1,40 @@
+##### Viewing the site locally
+
+You should have Ruby 2.1.x and Python 2.7.x (for [Pygments][pygments]) installed. I recommend using [rbenv][] and [pyenv][] to manage your Ruby & Python installations.
+
+First, you'll need to install Jekyll:
+
+```bash
+gem install jekyll
+```
+
+Then clone this repository and serve the site locally:
+
+```bash
+git clone git@github.com:cssu/cssu.cdf.toronto.edu.git
+cd cssu.cdf.toronto.edu/
+jekyll serve
+```
+
+You can use the `watch` flag when developing to instantly see the changes that you've made.
+
+```bash
+jekyll serve --watch
+```
+
+_NOTE: Changes to `config.yml` will not be instantly applied; you'll need to restart the server._
+
+##### Branching
+
+Use the `draft` branch to make any updates to the website. Whenever you want to publish your changes to the website, merge `draft` into `master` and then deploy:
+
+```bash
+# After making updates, merge `draft` into `master`
+git checkout master
+git merge draft
+
+# Deploy to CDF (see 'Deploying' below for steps to set up the cdf remote)
+git push cdf master
+```
+
+_IMPORTANT: It's okay for commits on_ `draft` _to contain bugs/issues, but_ `master` _should always point to a commit that is ready to be published._

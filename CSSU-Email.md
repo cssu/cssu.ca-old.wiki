@@ -1,6 +1,3 @@
-CSSU Email
-==========
-
 The CSSU uses [Namecheap's private email hosting service][namecheap-email]. Members with access to the CSSU Namecheap account can add mailboxes and reset passwords [here][namecheap-manage].
 
 ### Webmail

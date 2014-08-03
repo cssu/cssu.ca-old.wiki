@@ -38,3 +38,8 @@ git push cdf master
 ```
 
 _IMPORTANT: It's okay for commits on_ `draft` _to contain bugs/issues, but_ `master` _should always point to a commit that is ready to be published._
+
+[jekyll]:   http://jekyllrb.com/ "Jekyll"
+[pygments]: http://pygments.org/ "Pygments"
+[rbenv]:    https://github.com/sstephenson/rbenv
+[pyenv]:    https://github.com/yyuu/pyenv

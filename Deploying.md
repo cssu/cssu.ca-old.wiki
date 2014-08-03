@@ -102,4 +102,4 @@ exit
 chmod u+x ~/cssu.cdf.toronto.edu.git/hooks/post-receive
 ```
 
-Then see [Deploying](#deploying) to deploy from your local machine.
+Then see [Clone this repository and add a remote to deploy to CDF](#clone-this-repository-and-add-a-remote-to-deploy-to-cdf) to deploy from your local machine.

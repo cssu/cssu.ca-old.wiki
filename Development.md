@@ -67,6 +67,14 @@ git pull --rebase origin draft
 git push --force
 ```
 
+If someone else is working on the same feature branch as you, they would then have to overwrite their local branch with the rebased one you just pushed:
+
+```bash
+git checkout feature/cssu-now-selling-beer
+git fetch
+git reset --hard origin/feature/cssu-now-selling-beer
+```
+
 [jekyll]:   http://jekyllrb.com/ "Jekyll"
 [pygments]: http://pygments.org/ "Pygments"
 [rbenv]:    https://github.com/sstephenson/rbenv

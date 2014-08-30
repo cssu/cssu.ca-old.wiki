@@ -55,6 +55,10 @@ Updating your feature branch with `draft` changes:
 ```bash
 git checkout feature/cssu-now-selling-beer
 git pull --rebase origin draft
+
+# If you've already pushed commits to origin, 
+# you must force push your feature branch after rebasing:
+git push --force
 ```
 
 [jekyll]:   http://jekyllrb.com/ "Jekyll"

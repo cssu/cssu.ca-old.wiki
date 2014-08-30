@@ -2,10 +2,16 @@
 
 You should have Ruby 2.1.x and Python 2.7.x (for [Pygments][pygments]) installed. I recommend using [rbenv][] and [pyenv][] to manage your Ruby & Python installations.
 
-First, you'll need to install Jekyll:
+First, you'll need [bundler][]:
 
 ```bash
-gem install jekyll
+gem install bundler
+```
+
+Bundle the required gems:
+
+```bash
+bundle install
 ```
 
 Then clone this repository and serve the site locally:
@@ -65,3 +71,4 @@ git push --force
 [pygments]: http://pygments.org/ "Pygments"
 [rbenv]:    https://github.com/sstephenson/rbenv
 [pyenv]:    https://github.com/yyuu/pyenv
+[bundler]:  http://bundler.io/

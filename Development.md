@@ -1,4 +1,4 @@
-##### Viewing the site locally
+### Viewing the site locally
 
 You should have Ruby 2.1.x and Python 2.7.x (for [Pygments][pygments]) installed. I recommend using [rbenv][] and [pyenv][] to manage your Ruby & Python installations.
 
@@ -24,7 +24,7 @@ jekyll serve --watch
 
 _NOTE: Changes to `config.yml` will not be instantly applied; you'll need to restart the server._
 
-##### Branching
+### Branching
 
 Use the `draft` branch to make any updates to the website. Whenever you want to publish your changes to the website, merge `draft` into `master` and then deploy:
 
@@ -38,6 +38,24 @@ git push cdf master
 ```
 
 _IMPORTANT: It's okay for commits on_ `draft` _to contain bugs/issues, but_ `master` _should always point to a commit that is ready to be published._
+
+##### Pulling upstream changes
+
+Whenever you need to pull upstream changes into your local branch, or update your feature branch with the latest `draft` changes, please _rebase_ instead of _merge_. This will apply your changes on top of the upstream branch, avoiding messy merge commits.
+
+Pulling `draft` changes from upstream:
+
+```bash
+git checkout draft
+git pull --rebase
+```
+
+Updating your feature branch with `draft` changes:
+
+```bash
+git checkout feature/cssu-now-selling-beer
+git pull --rebase origin draft
+```
 
 [jekyll]:   http://jekyllrb.com/ "Jekyll"
 [pygments]: http://pygments.org/ "Pygments"

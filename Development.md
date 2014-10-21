@@ -1,3 +1,9 @@
+### View the `draft` site
+
+cssu.ca uses [Travis CI](https://travis-ci.org/cssu/cssu.ca) to [continuously deploy the `draft` branch to Heroku](http://docs.travis-ci.com/user/deployment/heroku/).
+
+Visit <http://draft.cssu.ca/> to view the current state of the site on the `draft` branch.
+
 ### Viewing the site locally
 
 You should have Ruby 2.1.x and Python 2.7.x (for [Pygments][pygments]) installed. I recommend using [rbenv][] and [pyenv][] to manage your Ruby & Python installations.

@@ -1,3 +1,3 @@
-Welcome to the cssu.cdf.toronto.edu wiki!
+Welcome to the cssu.ca wiki!
 
-This wiki contains documentation for the <http://cssu.cdf.toronto.edu> website, as well as other miscellaneous documents.
+This wiki contains documentation for the <https://cssu.ca> website, as well as other miscellaneous documents.

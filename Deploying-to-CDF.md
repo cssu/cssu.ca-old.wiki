@@ -68,7 +68,7 @@ cd cssu.cdf.toronto.edu.git/
 
 ##### Configure the _post-receive_ hook
 
-Paste into `~/cssu.cdf.toronto.edu.git/hooks/post-receive`:
+Paste into `~/cssu.cdf.toronto.edu.git/hooks/pre-receive`:
 
 ```bash
 #!/bin/bash -l
@@ -77,6 +77,14 @@ set -e
 GIT_REPO=$HOME/cssu.ca.git
 TMP_GIT_CLONE=$HOME/tmp/cssu.ca
 PUBLIC_WWW=/space/data/www/cssu/htdocs
+
+remove_tmp_repo () {
+  # Remove the temporary repo
+  cd ~
+  rm -rf $TMP_GIT_CLONE
+}
+# If there's an error, always remove the temporary repo
+trap remove_tmp_repo ERR
 
 # Clone the bare repo into a temporary repo with a working copy
 git clone $GIT_REPO $TMP_GIT_CLONE
@@ -100,8 +108,7 @@ fi
 echo "Done copying!"
 
 # Remove the temporary repo
-cd ~
-rm -rf $TMP_GIT_CLONE
+remove_tmp_repo
 ```
 
 ##### Set the hook to be executable

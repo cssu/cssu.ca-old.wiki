@@ -66,7 +66,7 @@ git clone --bare git@github.com:cssu/cssu.cdf.toronto.edu.git ~/cssu.cdf.toronto
 cd cssu.cdf.toronto.edu.git/
 ```
 
-##### Configure the _post-receive_ hook
+##### Configure the _pre-receive_ hook
 
 Paste into `~/cssu.cdf.toronto.edu.git/hooks/pre-receive`:
 
@@ -114,7 +114,7 @@ remove_tmp_repo
 ##### Set the hook to be executable
 
 ```bash
-chmod u+x ~/cssu.cdf.toronto.edu.git/hooks/post-receive
+chmod u+x ~/cssu.cdf.toronto.edu.git/hooks/pre-receive
 ```
 
 Then see [Clone this repository and add a remote to deploy to CDF](#clone-this-repository-and-add-a-remote-to-deploy-to-cdf) to deploy from your local machine.

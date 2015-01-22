@@ -72,6 +72,8 @@ Paste into `~/cssu.cdf.toronto.edu.git/hooks/post-receive`:
 
 ```bash
 #!/bin/bash -l
+set -e
+
 GIT_REPO=$HOME/cssu.ca.git
 TMP_GIT_CLONE=$HOME/tmp/cssu.ca
 PUBLIC_WWW=/space/data/www/cssu/htdocs
@@ -85,11 +87,6 @@ cd $TMP_GIT_CLONE
 # Use Jekyll to generate the static site
 echo "Building Jekyll site..."
 bundle install && bundle exec jekyll build
-
-if [ $? -ne 0 ]; then
-  echo "Failed to build Jekyll site!"
-  exit 1
-fi
 
 echo "Successfully built Jekyll site!"
 

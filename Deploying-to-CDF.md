@@ -74,6 +74,9 @@ Paste into `~/cssu.cdf.toronto.edu.git/hooks/pre-receive`:
 #!/bin/bash -l
 set -e
 
+# Set UTF-8 as default locale
+export LC_ALL="C.UTF-8"
+
 GIT_REPO=$HOME/cssu.ca.git
 TMP_GIT_CLONE=$HOME/tmp/cssu.ca
 PUBLIC_WWW=/space/data/www/cssu/htdocs

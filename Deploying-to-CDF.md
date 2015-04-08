@@ -15,12 +15,11 @@ nano ~cssuwww/.ssh/authorized_keys
 # Paste your public key into a new line in the file
 ```
 
-##### Clone this repository and add a remote to deploy to CDF
+##### Add a remote to deploy to CDF
 
 On your local machine:
 
 ```bash
-git clone git@github.com:cssu/cssu.cdf.toronto.edu.git
 git remote add cdf cssuwww@dbsrv1.cdf.toronto.edu:cssu.cdf.toronto.edu.git
 ```
 
@@ -97,6 +96,7 @@ cd $TMP_GIT_CLONE
 
 # Use Jekyll to generate the static site
 echo "Building Jekyll site..."
+gem install bundler
 bundle install && bundle exec jekyll build
 
 echo "Successfully built Jekyll site!"

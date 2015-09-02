@@ -6,7 +6,7 @@ Visit <http://draft.cssu.ca/> to view the current state of the site on the `draf
 
 ### Viewing the site locally
 
-You should have Ruby 2.1.x and Python 2.7.x (for [Pygments][pygments]) installed. I recommend using [rbenv][] and [pyenv][] to manage your Ruby & Python installations.
+You should have Ruby 2.2.1 and Python 2.7.x (for [Pygments][pygments]) installed. I recommend using [rbenv][] and [pyenv][] to manage your Ruby & Python installations.
 
 First, you'll need [bundler][]:
 

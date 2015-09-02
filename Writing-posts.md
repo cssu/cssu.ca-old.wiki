@@ -18,7 +18,7 @@ Two kinds of posts are on [cssu.ca][cssu]: _Events_ and _News_. To create a new 
     ```
 4. Write the content of your post below the frontmatter. The syntax is similar to [GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown/), including fenced code blocks.
 5. (Optional) Preview the site on your computer by [setting up Ruby and Jekyll](https://github.com/cssu/cssu.ca/wiki/Development#viewing-the-site-locally).
-6. Create a pull request from your branch onto `draft` and assign it to @elliottsj for review.
+6. Create a pull request from your branch onto `draft` and assign it to @qasim for review.
 
 Once your pull request is merged into `draft`, your post will be available on <https://draft.cssu.ca>, and will show up on <https://cssu.ca> when we deploy the site.
 

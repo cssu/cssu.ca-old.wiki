@@ -4,7 +4,8 @@ Two kinds of posts are on [cssu.ca][cssu]: _Events_ and _News_. To create a new 
 
     ![Create a git branch](https://cloud.githubusercontent.com/assets/2177366/5790025/0418bf82-9e54-11e4-856f-47922db64d80.png)
 
-2. Create a new [Markdown][markdown] file in either `_posts/events` or `_posts/news`, and follow the naming convention of `yyyy-MM-dd-title.md`, where `yyyy` is the year, `MM` is the month of the year, `dd` is the day in the month, and `title` is a lowercase, dash-separated title of the post. See [existing posts](https://github.com/cssu/cssu.ca/tree/master/_posts/events) for examples.
+2. Create a new [Markdown][markdown] file in either `_posts/events` or `_posts/news`, and follow the naming convention of `yyyy-MM-dd-title.md`, where `yyyy` is the year, `MM` is the month of the year, `dd` is the day in the month, and `title` is a lowercase, dash-separated title of the post. See [existing posts](https://github.com/cssu/cssu.ca/tree/master/_posts/events) for examples. You can also use the [PostGen tool](http://cssu.github.io/postgen/) for creating the Markdown files.
+
 3. Add [Jekyll frontmatter](http://jekyllrb.com/docs/frontmatter/) to the top of the new file, with a minimum of the following:
     
     ```md

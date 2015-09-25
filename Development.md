@@ -24,7 +24,7 @@ Then clone this repository and serve the site locally:
 
 ```bash
 git clone git@github.com:cssu/cssu.ca.git
-cd cssu.cdf.toronto.edu/
+cd cssu.ca/
 jekyll serve
 ```
 

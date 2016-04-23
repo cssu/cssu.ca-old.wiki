@@ -20,7 +20,7 @@ nano ~cssuwww/.ssh/authorized_keys
 On your local machine:
 
 ```bash
-git remote add cdf cssuwww@dbsrv1.cdf.toronto.edu:cssu.cdf.toronto.edu.git
+git remote add cdf cssuwww@dbsrv1.cdf.toronto.edu:cssu.ca.git
 ```
 
 Finally, to deploy the site, push your changes to the `cdf` remote:
@@ -61,13 +61,13 @@ gem install jekyll
 ##### Set up the remote repository
 
 ```bash
-git clone --bare git@github.com:cssu/cssu.cdf.toronto.edu.git ~/cssu.cdf.toronto.edu.git
-cd cssu.cdf.toronto.edu.git/
+git clone --bare git@github.com:cssu/cssu.ca.git ~/cssu.ca.git
+cd cssu.ca.git/
 ```
 
 ##### Configure the _pre-receive_ hook
 
-Paste into `~/cssu.cdf.toronto.edu.git/hooks/pre-receive`:
+Paste into `~/cssu.ca.git/hooks/pre-receive`:
 
 ```bash
 #!/bin/bash -l
@@ -117,7 +117,7 @@ remove_tmp_repo
 ##### Set the hook to be executable
 
 ```bash
-chmod u+x ~/cssu.cdf.toronto.edu.git/hooks/pre-receive
+chmod u+x ~/cssu.ca.git/hooks/pre-receive
 ```
 
 Then see [Clone this repository and add a remote to deploy to CDF](#clone-this-repository-and-add-a-remote-to-deploy-to-cdf) to deploy from your local machine.

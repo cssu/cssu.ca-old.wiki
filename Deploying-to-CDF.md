@@ -8,7 +8,16 @@ To deploy manually, your CDF account must first have access to dbsrv1.cdf.toront
 rake build
 
 # Deploy by copying the static site to dbsrv1 via rsync
-rsync --archive --compress --delete --rsh="ssh -l cssuwww" --verbose _site/ g4name@dbsrv1.cdf.toronto.edu:/space/data/www/cssu/htdocs
+rsync \
+  --archive \
+  --compress \
+  --delete \
+  --exclude="/gallery/" \
+  --exclude="/w/" \
+  --verbose \
+  --rsh="ssh -l cssuwww" \
+  _site/ \
+  g4name@dbsrv1.cdf.toronto.edu:/space/data/www/cssu/htdocs
 ```
 
 (Where _g4name_ is your actual CDF username)

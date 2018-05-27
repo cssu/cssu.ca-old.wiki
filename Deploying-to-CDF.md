@@ -1,1 +1,1 @@
-When commits are pushed to the `master` branch, Travis CI will automatically deploy the site to CDF. See [`.travis.yml`](https://github.com/cssu/cssu.ca/blob/draft/.travis.yml) and [`deploy.sh`](https://github.com/cssu/cssu.ca/blob/draft/deploy.sh).
+When commits are pushed to the `master` branch, Travis CI will automatically deploy the site to [GitHub Pages](https://pages.github.com/). See [`.travis.yml`](https://github.com/cssu/cssu.ca/blob/draft/.travis.yml) and [`deploy_pages.sh`](https://github.com/cssu/cssu.ca/blob/draft/deploy_pages.sh).
